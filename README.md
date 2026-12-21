@@ -34,7 +34,7 @@ Available for **Basic/JHS, SHS, and College/University** setups with custom bran
 
 Interested in deploying this system for your school or department?
 
-- **Email:** [your-email@gmail.com]
+- **Email:** felicienyhawxhap@gmail.com
 - **Subject Line:** `School Deployment Inquiry — [School Name]`
 
 *Built by FelixDevWorld.*

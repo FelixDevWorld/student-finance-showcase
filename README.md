@@ -30,4 +30,11 @@ A role-based campus finance & exam clearance portal built for **Ghanaian schools
 
 Available for **Basic/JHS, SHS, and College/University** setups with custom branding, student import, bursar training, and Paystack/MoMo integration.
 
+## Contact & School Deployments
+
+Interested in deploying this system for your school or department?
+
+- **Email:** [your-email@gmail.com]
+- **Subject Line:** `School Deployment Inquiry — [School Name]`
+
 *Built by FelixDevWorld.*
